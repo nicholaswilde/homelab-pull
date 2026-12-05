@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": ":house_with_garden: Homelab Pull :muscle:",
+  "description": "n ansible-pull repo for my homelab",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": [
+    "collections"
+  ]
+}
